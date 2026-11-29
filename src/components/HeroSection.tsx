@@ -67,7 +67,7 @@ const HeroSection = () => {
             </Link>
 
             <a
-              href="https://drive.google.com/drive/folders/1uZmo4RDdQi96g7jO-mAqSqJR6Rfb0o2e?usp=drive_link"
+              href="https://drive.google.com/drive/folders/1uJpW_kV3GlCsYO8QalgxPaMeDN4E66C-?usp=drive_link"
               download="Koli-Khatun-Resume.pdf"
               className="group inline-flex items-center gap-3 rounded-xl border border-slate-700 bg-slate-900/70 px-6 py-4 text-sm font-bold text-slate-200 transition-all duration-300 hover:-translate-y-1 hover:border-blue-500 hover:bg-slate-800 hover:text-blue-300"
             >

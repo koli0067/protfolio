@@ -1,20 +1,19 @@
-
 "use client";
 
 import { motion } from "framer-motion";
-import { FaGraduationCap, FaCalendarAlt, FaCheckCircle } from "react-icons/fa";
+import { FaGraduationCap, FaCalendarAlt, FaSpinner } from "react-icons/fa";
 
 export default function EducationSection() {
   const educationData = [
     {
-      degree: "Higher Secondary Certificate (HSC)",
-      institution: "Fulchari Government Degree College",
-      duration: "2025",
-      result: "Passed",
+      degree: "Bachelor of Social Science (BSS)",
+      institution: "Fulchari Government Degree College", // অন্য কলেজ হলে নামটি পরিবর্তন করে নিও
+      duration: "2026 - Present",
+      result: "Ongoing",
       details: [
-        "Group: Arts",
-        "Developed communication, critical thinking, and analytical skills.",
-        "Completed higher secondary education in 2025.",
+        "Field of Study: Social Science (BSS)",
+        "Currently pursuing undergraduate studies alongside full-stack web development.",
+        "Developing strong analytical, research, and problem-solving skills.",
       ],
     },
   ];
@@ -89,11 +88,11 @@ export default function EducationSection() {
                     <div className="flex flex-wrap gap-2 md:flex-col md:items-start">
                       <span className="inline-flex items-center gap-2 rounded-full border border-blue-400/20 bg-blue-500/10 px-3 py-2 text-sm font-semibold text-blue-300">
                         <FaCalendarAlt size={13} />
-                        Passing Year: {item.duration}
+                        Session: {item.duration}
                       </span>
 
-                      <span className="inline-flex items-center gap-2 rounded-full border border-emerald-400/20 bg-emerald-500/10 px-3 py-2 text-sm font-semibold text-emerald-300">
-                        <FaCheckCircle size={13} />
+                      <span className="inline-flex items-center gap-2 rounded-full border border-amber-400/20 bg-amber-500/10 px-3 py-2 text-sm font-semibold text-amber-300">
+                        <FaSpinner size={13} />
                         {item.result}
                       </span>
                     </div>

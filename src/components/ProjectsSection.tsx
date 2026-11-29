@@ -43,17 +43,21 @@ const projects = [
   number: "02",
 },
   {
-    title: "FitLog",
-    subtitle: "Fitness Tracker",
+    title: "FixMate",
+    subtitle: "Service Booking & Repair Platform",
     description:
-      "A fitness tracking application designed to organize workout routines, monitor daily activity, and help users keep track of their fitness goals.",
+      "A full-stack home repair and service booking platform connecting customers with verified technicians, featuring booking workflows, role-based access control, Stripe payments, and admin moderation.",
     techStack: [
       "Next.js App Router",
       "TypeScript",
       "Tailwind CSS",
+      "Express",
+      "MongoDB",
+      "BetterAuth",
+      "Stripe",
     ],
-    liveLink: "https://fit-logo-app.vercel.app/",
-    githubLink: "https://github.com/koli/fitlog",
+    liveLink: "https://fixmate-client-side.vercel.app/",
+    githubLink: "https://github.com/koli0067/fixmate-client",
     number: "03",
   },
 ];
