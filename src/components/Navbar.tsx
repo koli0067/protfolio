@@ -40,7 +40,7 @@ export default function Navbar() {
             </span>
 
             <span className="text-[11px] font-medium tracking-[0.15em] text-slate-400">
-              FRONTEND DEVELOPER
+              FULL STACK DEVELOPER
             </span>
           </span>
         </Link>

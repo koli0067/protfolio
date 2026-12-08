@@ -50,10 +50,10 @@ export default function Footer() {
             </a>
 
             <p className="mt-5 max-w-sm text-base leading-8 text-slate-400">
-              Hi, I'm Koli Khatun, a Frontend Developer passionate
-              about creating modern, responsive, and user-friendly web
-              applications. My goal is to grow as a Full-Stack Developer
-              and build meaningful digital experiences.
+              Hi, I'm Koli Khatun, a Full Stack Developer passionate
+              about building modern, responsive, and user-friendly web
+              applications. I enjoy working with both frontend and backend
+              technologies to create meaningful digital experiences.
             </p>
 
             <div className="mt-7 flex gap-4">
@@ -130,7 +130,7 @@ export default function Footer() {
 
             <p className="mt-7 text-base leading-8 text-slate-400">
               I'm always interested in learning, collaborating, and
-              exploring new opportunities in web development.
+              exploring new opportunities in full stack development.
             </p>
 
             <a

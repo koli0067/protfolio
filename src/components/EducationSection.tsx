@@ -4,19 +4,19 @@ import { motion } from "framer-motion";
 import { FaGraduationCap, FaCalendarAlt, FaSpinner } from "react-icons/fa";
 
 export default function EducationSection() {
-  const educationData = [
-    {
-      degree: "Bachelor of Social Science (BSS)",
-      institution: "Fulchari Government Degree College", // অন্য কলেজ হলে নামটি পরিবর্তন করে নিও
-      duration: "2026 - Present",
-      result: "Ongoing",
-      details: [
-        "Field of Study: Social Science (BSS)",
-        "Currently pursuing undergraduate studies alongside full-stack web development.",
-        "Developing strong analytical, research, and problem-solving skills.",
-      ],
-    },
-  ];
+const educationData = [
+  {
+    degree: "Bachelor of Social Science (BSS)",
+    institution: "Fulchhari Government Degree College",
+    duration: "2026 - Present",
+    result: "Ongoing",
+    details: [
+      "Field of Study: Social Science",
+      "Currently pursuing a BSS degree alongside full-stack web development.",
+      "Building analytical, research, and problem-solving skills.",
+    ],
+  },
+];
 
   return (
     <section

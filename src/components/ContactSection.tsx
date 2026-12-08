@@ -1,4 +1,4 @@
-"use client"
+"use client";
 
 import { motion } from "framer-motion";
 import {
@@ -20,7 +20,7 @@ export default function ContactSection() {
     {
       title: "Phone Number",
       value: "+8801779084963",
-      href: "tel:+8801XXXXXXXXX",
+      href: "tel:+8801779084963",
       icon: FaPhone,
     },
     {
@@ -82,9 +82,9 @@ export default function ContactSection() {
             </h3>
 
             <p className="mt-4 max-w-lg leading-7 text-slate-400">
-              I&apos;m always interested in discussing web development,
-              collaborating on projects, and exploring new opportunities.
-              You can reach me using the details below.
+              I&apos;m always interested in discussing full stack web
+              development, collaborating on projects, and exploring new
+              opportunities. You can reach me using the details below.
             </p>
 
             <div className="mt-8 space-y-4">
@@ -147,8 +147,8 @@ export default function ContactSection() {
               </div>
 
               <p className="mt-3 text-sm leading-6 text-slate-400">
-                Interested in junior frontend developer roles,
-                internships, and opportunities to grow as a developer.
+                Interested in full stack developer roles, remote
+                opportunities, and opportunities to grow as a developer.
               </p>
             </div>
           </motion.div>

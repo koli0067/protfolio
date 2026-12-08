@@ -22,7 +22,7 @@ const HeroSection = () => {
       <div className="pointer-events-none absolute -bottom-24 -left-24 -z-10 h-96 w-96 rounded-full bg-indigo-600/20 blur-3xl" />
       <div className="pointer-events-none absolute left-1/2 top-1/2 -z-10 h-72 w-72 -translate-x-1/2 -translate-y-1/2 rounded-full bg-blue-500/5 blur-3xl" />
 
-      <div className="relative max-w-7xl mx-auto grid items-center gap-16 lg:grid-cols-2 lg:gap-20">
+      <div className="relative mx-auto grid max-w-7xl items-center gap-16 lg:grid-cols-2 lg:gap-20">
         {/* Introduction */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -32,7 +32,7 @@ const HeroSection = () => {
           {/* Badge */}
           <p className="mb-6 inline-flex items-center gap-2 rounded-full border border-blue-400/20 bg-blue-500/10 px-4 py-2 text-sm font-semibold text-blue-300">
             <span className="h-2 w-2 animate-pulse rounded-full bg-blue-400" />
-            Frontend Developer Portfolio
+            Full Stack Developer Portfolio
           </p>
 
           <p className="text-lg font-medium text-slate-300 sm:text-xl">
@@ -44,16 +44,17 @@ const HeroSection = () => {
           </h1>
 
           <h2 className="mt-5 text-2xl font-bold leading-snug text-blue-400 sm:text-3xl lg:text-4xl">
-            Frontend Developer
+            Full Stack Developer
           </h2>
 
           {/* Description */}
           <p className="mt-6 max-w-xl text-base leading-8 text-slate-300 sm:text-lg">
-            I am a Frontend Developer passionate about building modern,
-            responsive, and user-friendly web applications. I enjoy turning
-            ideas into functional interfaces using React.js, Next.js,
-            TypeScript, and Tailwind CSS. I am continuously improving my
-            skills and working toward becoming a Full-Stack Developer.
+            I am a Full Stack Developer passionate about building modern,
+            responsive, and user-friendly web applications. I enjoy creating
+            interactive user interfaces and developing backend functionality
+            using React.js, Next.js, Node.js, Express.js, MongoDB, and
+            TypeScript. I am continuously improving my skills and building
+            practical web applications.
           </p>
 
           {/* Action Buttons */}
@@ -67,7 +68,7 @@ const HeroSection = () => {
             </Link>
 
             <a
-              href="https://drive.google.com/drive/folders/1uJpW_kV3GlCsYO8QalgxPaMeDN4E66C-?usp=drive_link"
+              href="https://drive.google.com/drive/folders/1uZmo4RDdQi96g7jO-mAqSqJR6Rfb0o2e?usp=sharing"
               download="Koli-Khatun-Resume.pdf"
               className="group inline-flex items-center gap-3 rounded-xl border border-slate-700 bg-slate-900/70 px-6 py-4 text-sm font-bold text-slate-200 transition-all duration-300 hover:-translate-y-1 hover:border-blue-500 hover:bg-slate-800 hover:text-blue-300"
             >
@@ -119,7 +120,7 @@ const HeroSection = () => {
             <div className="relative aspect-[4/5] overflow-hidden rounded-[1.5rem] bg-gradient-to-br from-slate-800 to-blue-950">
               <Image
                 src="/image.png"
-                alt="Koli Khatun - Frontend Developer"
+                alt="Koli Khatun - Full Stack Developer"
                 fill
                 priority
                 sizes="(max-width: 1024px) 90vw, 420px"
@@ -141,7 +142,7 @@ const HeroSection = () => {
               <div className="min-w-0">
                 <p className="font-bold text-white">Koli Khatun</p>
                 <p className="mt-1 text-xs leading-5 text-slate-400 sm:text-sm">
-                  Frontend Developer | Aspiring Full-Stack Developer
+                  Full Stack Developer
                 </p>
               </div>
             </div>

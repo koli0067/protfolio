@@ -4,7 +4,6 @@
 import { motion } from "framer-motion";
 import {
   FaCode,
-  FaGithub,
   FaLaptopCode,
   FaLightbulb,
   FaRocket,
@@ -25,9 +24,9 @@ const highlights = [
   },
   {
     icon: FaLaptopCode,
-    title: "Building Web Interfaces",
+    title: "Full Stack Development",
     description:
-      "I enjoy creating responsive layouts, reusable React components, and user-friendly web experiences.",
+      "I enjoy building responsive user interfaces, developing backend functionality, and creating complete web applications.",
   },
   {
     icon: FaLightbulb,
@@ -96,40 +95,38 @@ const AboutSection = () => {
                 <strong className="font-semibold text-white">
                   Koli Khatun
                 </strong>
-                , a Frontend Developer passionate about building
+                , a Full Stack Developer passionate about building
                 modern, responsive, and user-friendly web applications.
               </p>
 
               <p>
                 My web development journey started with HTML, CSS,
                 and JavaScript. As I continued learning, I explored
-                React.js and Next.js to build interactive interfaces
+                React.js and Next.js to build interactive user interfaces
                 and create practical web projects.
               </p>
 
               <p>
-                I enjoy turning ideas into functional interfaces,
-                writing reusable code, improving user experiences,
-                and solving problems through hands-on development.
+                Alongside frontend development, I have been learning
+                backend technologies such as Node.js, Express.js,
+                and MongoDB to understand server-side development,
+                database management, and REST APIs.
               </p>
 
               <p>
-                Currently, I am expanding my knowledge of backend
-                development with Node.js, Express.js, and MongoDB.
-                My goal is to become a Full-Stack Developer, contribute
-                to a professional development team, and build useful
-                web applications that create real value.
+                I enjoy solving problems, writing reusable code,
+                and building complete web applications. My goal is
+                to grow as a Full Stack Developer, contribute to a
+                professional development team, and create useful
+                applications that solve real-world problems.
               </p>
             </div>
 
-           
-
             {/* Action Buttons */}
-            <div className="mt-6"> 
-
-               <a
+            <div className="mt-6">
+              <a
                 href="#projects"
-                className="inline-flex items-center bg-blue-600 gap-2 rounded-xl border border-slate-700 px-6 py-3 text-[14px] font-semibold text-white transition duration-300 hover:border-blue-500 hover:bg-blue-500"
+                className="inline-flex items-center gap-2 rounded-xl border border-slate-700 bg-blue-600 px-6 py-3 text-[14px] font-semibold text-white transition duration-300 hover:border-blue-500 hover:bg-blue-500"
               >
                 <FaRocket size={16} />
                 View Projects
@@ -157,7 +154,7 @@ const AboutSection = () => {
                     Koli Khatun
                   </h4>
                   <p className="mt-1 text-sm text-slate-400">
-                    Frontend Developer
+                    Full Stack Developer
                   </p>
                 </div>
 
@@ -192,7 +189,15 @@ const AboutSection = () => {
                   <p className="whitespace-nowrap pl-4 text-slate-300">
                     role:{" "}
                     <span className="text-emerald-300">
-                      &quot;Frontend Developer&quot;
+                      &quot;Full Stack Developer&quot;
+                    </span>
+                    ,
+                  </p>
+
+                  <p className="whitespace-nowrap pl-4 text-slate-300">
+                    skills:{" "}
+                    <span className="text-emerald-300">
+                      [&quot;Frontend&quot;, &quot;Backend&quot;]
                     </span>
                     ,
                   </p>
@@ -202,21 +207,13 @@ const AboutSection = () => {
                     <span className="text-emerald-300">
                       &quot;Building for the web&quot;
                     </span>
-                    ,
-                  </p>
-
-                  <p className="whitespace-nowrap pl-4 text-slate-300">
-                    goal:{" "}
-                    <span className="text-emerald-300">
-                      &quot;Full-Stack Developer&quot;
-                    </span>
                   </p>
 
                   <p className="text-purple-400">{"};"}</p>
                 </div>
               </div>
 
-              {/* Technology Icons - Visual Decoration Only */}
+              {/* Technology Icons */}
               <div className="mt-5 grid grid-cols-4 gap-3">
                 {[
                   {
@@ -269,9 +266,9 @@ const AboutSection = () => {
                 </div>
 
                 <p className="mt-3 text-sm leading-7 text-slate-300">
-                  Growing as a developer, learning backend technologies,
-                  and building complete web applications through
-                  practical experience.
+                  Growing as a developer, improving my technical
+                  skills, and building complete web applications
+                  through practical experience.
                 </p>
               </div>
             </div>
