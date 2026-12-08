@@ -21,7 +21,7 @@ const projects = [
       "Better Auth",
     ],
     liveLink: "https://bazar-dor-app-ten.vercel.app/",
-    githubLink: "https://github.com/koli/bazardor",
+    githubLink: "https://github.com/koli0067/bazar-dor-app",
     number: "01",
   },
   {
